@@ -238,7 +238,7 @@ export default function AdminModule({products,collections,components,requests,cu
   return <div className="min-h-screen bg-[#fbf7f2] text-[#30231d]">
     <header className="sticky top-0 z-30 border-b border-[#eadfd5] bg-[#fffdfa]/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-360 items-center justify-between gap-4 px-4 sm:px-7">
-        <Link to="/" className="font-display text-2xl tracking-[.1em]">STYLEFIT<span className="text-[#a85e3e]">.</span><span className="ml-2 hidden text-[10px] font-semibold tracking-[.14em] text-[#8a786d] sm:inline">DESIGNER STUDIO</span></Link>
+        <Link to="/" className="font-display text-2xl tracking-['1em']">STYLEFIT<span className="text-[#a85e3e]">.</span><span className="ml-2 hidden text-[10px] font-semibold tracking-[.14em] text-[#8a786d] sm:inline">DESIGNER STUDIO</span></Link>
         <div className="flex items-center gap-2 text-xs font-medium"><Link to="/" className="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-[#70432f] hover:bg-[#f4e8df]"><Store size={15}/> Storefront</Link><span className="hidden text-[#d9c7b9] sm:inline">|</span><span className="hidden text-[#8a786d] sm:inline">Fashion designer · Admin</span></div>
       </div>
     </header>

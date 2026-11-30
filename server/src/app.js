@@ -17,7 +17,7 @@ const app = express();
 
 // Middleware runs before routes. JSON middleware lets routes read request.body.
 app.use(cors());
-app.use(express.json({ limit: '7mb' }));
+app.use(express.json());
 
 app.get('/api/health', (request, response) => {
   response.status(200).json({ message: 'StyleFit API is running.' });
