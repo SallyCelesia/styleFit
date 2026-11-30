@@ -1,5 +1,6 @@
 import express from 'express';
 import cors from 'cors';
+import { corsOptions } from './config/cors.js';
 import dressRoutes from './routes/dressRoutes.js';
 import collectionRoutes from './routes/collectionRoutes.js';
 import sizeRoutes from './routes/sizeRoutes.js';
@@ -16,11 +17,7 @@ import errorHandler from './middleware/errorHandler.js';
 const app = express();
 
 // Middleware runs before routes. JSON middleware lets routes read request.body.
-const corsOptions = {
-  origin: 'https://style-fit-frontend.vercel.app',
-  methods: ['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization'],
-};
+
 
 app.use(cors(corsOptions));
 app.options(/.*/, cors(corsOptions));

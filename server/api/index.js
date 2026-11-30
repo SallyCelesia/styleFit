@@ -1,19 +1,21 @@
 import app from '../src/app.js';
 import { connectToDatabase } from '../src/config/database.js';
+import { allowedOrigins, corsOptions } from '../src/config/cors.js';
 
-const frontendOrigin = 'https://style-fit-mu.vercel.app';
-const corsHeaders = {
-  'Access-Control-Allow-Origin': frontendOrigin,
-  'Access-Control-Allow-Methods': 'GET, HEAD, POST, PUT, PATCH, DELETE, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, Authorization',
-};
+function applyCorsHeaders(request, response) {
+  const origin = request.headers.origin;
+  if (origin && allowedOrigins.has(origin)) {
+    response.setHeader('Access-Control-Allow-Origin', origin);
+  }
+  response.setHeader('Access-Control-Allow-Methods', corsOptions.methods.join(', '));
+  response.setHeader('Access-Control-Allow-Headers', corsOptions.allowedHeaders.join(', '));
+  response.setHeader('Vary', 'Origin');
+}
 
 let databaseConnection;
 
 export default async function handler(request, response) {
-  for (const [name, value] of Object.entries(corsHeaders)) {
-    response.setHeader(name, value);
-  }
+  applyCorsHeaders(request, response);
 
   if (request.method === 'OPTIONS') {
     response.statusCode = 204;
