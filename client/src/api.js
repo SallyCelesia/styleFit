@@ -1,4 +1,4 @@
-const API_URL = (import.meta.env.VITE_API_URL ?? '').replace(/\/$/, '');
+const API_URL = (import.meta.env.BACKEND_API_URL ?? '').replace(/\/$/, '');
 
 export async function apiRequest(path, options = {}) {
   const response = await fetch(`${API_URL}${path}`, {
