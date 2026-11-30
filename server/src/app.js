@@ -16,9 +16,14 @@ import errorHandler from './middleware/errorHandler.js';
 const app = express();
 
 // Middleware runs before routes. JSON middleware lets routes read request.body.
-app.use(cors({
+const corsOptions = {
   origin: 'https://style-fit-frontend.vercel.app',
-}));
+  methods: ['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization'],
+};
+
+app.use(cors(corsOptions));
+app.options(/.*/, cors(corsOptions));
 app.use(express.json());
 
 app.get('/api/health', (request, response) => {
