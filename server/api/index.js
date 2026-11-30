@@ -1,7 +1,7 @@
 import app from '../src/app.js';
 import { connectToDatabase } from '../src/config/database.js';
 
-const frontendOrigin = 'https://style-fit-frontend.vercel.app';
+const frontendOrigin = 'https://style-fit-mu.vercel.app';
 const corsHeaders = {
   'Access-Control-Allow-Origin': frontendOrigin,
   'Access-Control-Allow-Methods': 'GET, HEAD, POST, PUT, PATCH, DELETE, OPTIONS',
