@@ -1,0 +1,23 @@
+[
+  {
+    "id": "party-wear",
+    "title": "Party Wear",
+    "category": "OCCASION",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=85",
+    "link": "/collections/party-wear"
+  },
+  {
+    "id": "everyday-elegance",
+    "title": "Everyday Elegance",
+    "category": "EVERYDAY",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "link": "/collections/everyday"
+  },
+  {
+    "id": "made-to-measure",
+    "title": "Made to Measure",
+    "category": "MADE FOR YOU",
+    "image": "https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=900&q=85",
+    "link": "/try-on"
+  }
+]

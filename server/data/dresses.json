@@ -1,0 +1,68 @@
+﻿[
+  {
+    "id": "slip",
+    "name": "Bias slip",
+    "description": "Satin midi",
+    "category": "Cocktail Dresses",
+    "price": 6999,
+    "oldPrice": 9999,
+    "discount": 30,
+    "rating": 4.7,
+    "reviews": 102,
+    "fabric": "Chiffon and Crepe",
+    "sizes": "S - XXL",
+    "color": "Sage",
+    "tag": "Trending",
+    "image": "",
+    "designEase": { "bust": 3, "waist": 6, "hips": 6 },
+    "colors": [
+      { "name": "Champagne", "hex": "#c79c70" },
+      { "name": "Blush", "hex": "#ca8582" },
+      { "name": "Onyx", "hex": "#282321" }
+    ]
+  },
+  {
+    "id": "skater",
+    "name": "Skater",
+    "description": "Crepe cap sleeve",
+    "category": "Evening Gowns",
+    "price": 9499,
+    "oldPrice": 12999,
+    "discount": 27,
+    "rating": 4.9,
+    "reviews": 86,
+    "fabric": "Silk and Net",
+    "sizes": "XS - XXL",
+    "color": "Mauve",
+    "tag": "New arrival",
+    "image": "",
+    "designEase": { "bust": 5, "waist": 3, "hips": 12 },
+    "colors": [
+      { "name": "Cobalt", "hex": "#3155ac" },
+      { "name": "Poppy", "hex": "#bd4238" },
+      { "name": "Sage", "hex": "#8b9e7d" }
+    ]
+  },
+  {
+    "id": "gown",
+    "name": "Trumpet gown",
+    "description": "Velvet strapless gown",
+    "category": "Evening Gowns",
+    "price": 7999,
+    "oldPrice": 10999,
+    "discount": 27,
+    "rating": 4.8,
+    "reviews": 124,
+    "fabric": "Georgette and Satin",
+    "sizes": "XS - XXL",
+    "color": "Rose",
+    "tag": "Bestseller",
+    "image": "",
+    "designEase": { "bust": 2, "waist": 3, "hips": 4 },
+    "colors": [
+      { "name": "Emerald", "hex": "#175b48" },
+      { "name": "Burgundy", "hex": "#702e43" },
+      { "name": "Midnight", "hex": "#252943" }
+    ]
+  }
+]

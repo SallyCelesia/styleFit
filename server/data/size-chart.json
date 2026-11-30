@@ -1,0 +1,7 @@
+[
+  { "size": "XS", "ukSize": 6, "bust": 80, "waist": 62, "hips": 86 },
+  { "size": "S", "ukSize": 8, "bust": 84, "waist": 66, "hips": 90 },
+  { "size": "M", "ukSize": 10, "bust": 88, "waist": 70, "hips": 94 },
+  { "size": "L", "ukSize": 12, "bust": 94, "waist": 76, "hips": 100 },
+  { "size": "XL", "ukSize": 14, "bust": 100, "waist": 82, "hips": 106 }
+]
